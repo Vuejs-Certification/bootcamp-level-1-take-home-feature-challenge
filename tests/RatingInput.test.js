@@ -125,7 +125,7 @@ describe("Rating Input", () => {
 
     const ratingWrapper = wrapper.find('[data-test="rating-wrapper"]');
     ratingWrapper.trigger("keydown", {
-      key: "ArrowLeft",
+      key: "ArrowDown",
     });
     await nextTick();
 
